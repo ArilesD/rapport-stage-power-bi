@@ -6,6 +6,8 @@ L’objectif est de repérer les écarts entre territoires dans des domaines com
 
 **Outils :** Power BI, Power Query, DAX, SQLite, DBeaver et Talend Open Studio.
 
+[Présentation du projet dans mon portfolio](https://ariles.pages.dev/#fiche-equipements)
+
 ## Aperçus du projet
 
 ### Comparer les départements entre 2019 et 2024
